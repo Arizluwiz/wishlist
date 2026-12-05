@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>₱1,500–₱2,000 CASH | Interactive Wishlist</title>
+    <meta
+      name="description"
+      content="A premium interactive cash wishlist tracker dedicated exclusively to achieving ₱1,500–₱2,000 CASH."
+    />
+    <meta property="og:title" content="₱1,500–₱2,000 CASH | Interactive Wishlist" />
+    <meta
+      property="og:description"
+      content="A premium interactive cash wishlist tracker dedicated exclusively to achieving ₱1,500–₱2,000 CASH."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('cash_wishlist_state_v1');
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.theme === 'light') {
+              document.documentElement.classList.remove('dark');
+            } else {
+              document.documentElement.classList.add('dark');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F5F0] text-[#171512] dark:bg-[#0A0B0E] dark:text-[#F6F4EF] antialiased selection:bg-[#D4AF37]/30 selection:text-[#F6F4EF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

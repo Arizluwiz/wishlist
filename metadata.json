@@ -1,0 +1,6 @@
+{
+  "name": "₱1,500–₱2,000 CASH Wishlist",
+  "description": "A premium interactive cash wishlist tracker dedicated exclusively to achieving ₱1,500–₱2,000 CASH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
